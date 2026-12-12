@@ -1,23 +1,62 @@
-# Hari | Editorial Software Engineering Portfolio
+# 👨‍💻 Hari | Developer Portfolio
 
-A zero-dependency, luxury editorial static portfolio built with semantic HTML5, modern CSS custom properties, and vanilla JavaScript. No build step required.
+### Building the Future, One Line of Code at a Time. 🚀
 
-## Color System
-- `#0B0F14` — Midnight Obsidian canvas & deep surfaces
-- `#F4FFF6` — Crisp Mint-White typography & hairlines
-- `#C0FF3E` — Electric Lime primary actions & emphasis
-- `#4361EE` — Cobalt Blue secondary accents, telemetry & ambient depth
+Welcome to my personal portfolio repository! This is where technology, creativity, and innovation come together. My portfolio showcases my journey as a Computer Science Engineering student, software developer, and technology enthusiast.
 
-## Quick Start & Deployment
-- **Preview locally:** Open `index.html` directly in any modern browser.
-- **Deploy:** Drag and drop this folder onto **Vercel**, **Netlify**, or **GitHub Pages**.
+🌐 **Live Portfolio:** [Visit My Website](https://your-portfolio-url.com)
 
-## Customizing Your Details
-1. **Links, Skills, Projects & Timeline (`script.js`):**
-   - Edit `CONFIG` at the top of `script.js` with your real `emailAddress`, `email` (`mailto:...`), `github`, and `linkedin` URLs.
-   - Update `PROJECTS` with your GitHub repository URLs (`gh`), live demo URLs (`live`), and optional 16:10 screenshots (`img`, e.g. `"assets/helyara.webp"`).
-   - Add internships, hackathons, or certifications to the `TIMELINE` array in `script.js`.
-2. **Theme Tokens (`style.css`):**
-   - Color and font variables live in `:root` at the top of `style.css` (`--bg`, `--text`, `--accent`, `--cobalt`, `--serif`, `--sans`, `--mono`).
-3. **Portrait (`assets/portrait.webp`):**
-   - Replace `assets/portrait.webp` with any 4:5 portrait photograph while keeping the same filename.
+---
+
+## ✨ About Me
+
+I'm a Computer Science Engineering student passionate about building innovative digital experiences and solving real-world problems through technology.
+
+- 💻 Interested in Software Development & Full Stack Engineering.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🌐 Building modern, responsive web applications.
+- 🚀 Passionate about turning ideas into real-world products.
+- 🎯 Focused on continuous learning and engineering excellence.
+
+---
+
+## 🛠️ Tech Stack
+
+| Category    | Technologies                 |
+| ----------- | ---------------------------- |
+| Frontend    | HTML, CSS, JavaScript, React |
+| Backend     | Node.js, Express.js          |
+| Programming | Java, C, Python              |
+| Database    | MongoDB, MySQL               |
+| Tools       | Git, GitHub, VS Code         |
+| Exploring   | AI/ML, 3D Web Experiences    |
+
+---
+
+## 🚀 Featured Projects
+
+Explore some of my development projects:
+
+- **Helyara AI** – AI-powered healthcare technology concept.
+- **LetsFixUp AI** – A concept focused on helping people report public issues and find solutions.
+- **Personal Portfolio** – My interactive digital identity and developer showcase.
+
+---
+
+## 🌐 Connect With Me
+
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/)
+- 🐙 GitHub: [@harikarantech](https://github.com/harikarantech)
+- 🌐 Portfolio: [Visit Website](https://your-portfolio-url.com)
+
+---
+
+## 💡 My Philosophy
+
+> "Don't just learn technology. Build something that makes a difference."
+
+---
+
+⭐ If you like my work, consider giving this repository a star!
+
+**Designed & Developed with ❤️ by Hari.**
